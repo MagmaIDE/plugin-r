@@ -8,7 +8,6 @@
    :entry "main.janet"
    :languages ["r"]
    :extensions {"r" ["r" "R"]}
-   :lsp {"r" {:markers ["DESCRIPTION" ".Rprofile"] :single-file true :args ["--slave" "-e" "languageserver::run()"]}}
    :toolchain {:id "r.toolchain"
                :language "r"
                :detect ["DESCRIPTION"]

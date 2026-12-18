@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "r" "treesitter")
-(semantic/register-provider "r" "lsp")
-
 # ── Fallback highlighting ────────────────────────────────────────────────────
 
 (syntax/define-rules "r"
@@ -88,3 +86,5 @@
 
 (keymap/set "space c t" "r-run-test-at-cursor" :r-mode)
 (keymap/set "space c r" "r-run-current-file" :r-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
